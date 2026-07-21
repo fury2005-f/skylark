@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+venv/
+.venv/
+
+# Runtime artifacts
+graphql_response_*.json
+column_mapping.json
+debug_*.py
+verify_*.py
+test_tool_call.py
+find_*.py
+check_live_*.py
+audit_*.py
